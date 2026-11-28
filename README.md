@@ -1,4 +1,4 @@
-# Hi. I'm Vincent kingori 👋
+# Hi, I'm Vincent Kingori 👋
 
 ### Aspiring Software Developer | ICT Professional | Tech Enthusiast
 
