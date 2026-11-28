@@ -12,7 +12,7 @@ development, technology, and problem-solving.
 
   - 📍 Based in Kenya <img src="https://flagcdn.com/w40/ke.png" width="25" alt="Kenyan Flag" />
 
-  Thanks For Visiting My Profile😎
+  Thanks For Visiting My Profile😎.
 
   
 
